@@ -10,7 +10,7 @@ for e := range events { //Reciving events
 				if s == 184 { // 184 is the sound of fish hooked
 					g.UseItem(true) //reeling
 					time.Sleep(time.Millisecond * 500)
-					g.UseItem(true) //swing
+					g.UseItem(true) //next swing
 				}
 			})
 			g.UseItem(true) //swing
