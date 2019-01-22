@@ -6,5 +6,5 @@ GoMCBot implements a Minecraft client and allows you control your character in g
 2. [Handle events](https://github.com/Tnze/gomcbot/wiki/Handle-events)
 3. [Chat /Command](https://github.com/Tnze/gomcbot/wiki/Chat)
 
-#Example
+# Example
 - [Auto Fish](https://github.com/Tnze/gomcbot/wiki/Auto-Fish)
