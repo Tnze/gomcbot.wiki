@@ -19,3 +19,5 @@ for e := range events { //Reciving events
 }
 ```
 After preparing fishing (look at water and hold a fishing rod), quit game and run the code. You could join with another account to check if robot is work.
+
+![fishing machine is not needed](./2019-01-22_23.09.23.png)
