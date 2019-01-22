@@ -3,7 +3,7 @@
 package main
 
 import (
-	// mb "github.com/Tnze/gomcbot"
+	mb "github.com/Tnze/gomcbot"
 	auth "github.com/Tnze/gomcbot/authenticate"
 )
 
