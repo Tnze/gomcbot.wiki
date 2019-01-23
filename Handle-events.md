@@ -30,3 +30,13 @@ The pos can be 0, 1 or 2. It tells where client should display this message:
  - 2: game info (above hotbar) 
  
 The `msg` is a JSON string which format you can found [here](https://wiki.vg/Chat)
+
+# Sound Event
+Like Chat, the sound played event is also a callback. To set a sound callback function, use 
+```go
+func (g *Game) SetSoundCallBack(handler func(sound int32, x, y, z float64, Volume, Pitch float32))
+```
+For sound id, see: https://pokechu22.github.io/Burger/1.13.2.html#sounds  
+- x, y, z is the position the sound played.  
+- Volume is the volume of the sound.  
+- Pitch is the direction of the sound.  
