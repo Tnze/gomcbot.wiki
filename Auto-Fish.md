@@ -6,7 +6,7 @@ for e := range events { //Reciving events
 	case mb.PlayerSpawnEvent:
 		fmt.Println("Player is spawn! start fishing!")
 		go func() {
-			g.SetSoundCallBack(func(s int32, x, y, z float64, v, p float32 {
+			g.SetSoundCallBack(func(s int32, x, y, z float64, v, p float32) {
 				if s == 184 { // 184 is the sound of fish hooked
 					g.UseItem(true) //reeling
 					time.Sleep(time.Millisecond * 500)
