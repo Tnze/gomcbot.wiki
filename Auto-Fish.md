@@ -1,6 +1,7 @@
 > This guide shows how do you create a fishing robot using gomcbot.  
 
-After you [join a server](https://github.com/Tnze/gomcbot/wiki/Join-a-server), use `g.UseItem(true)` to swing your rod (which hold in hand beforehand). Then listening the sound of fish hooked and call `g.UseItem(true)` again to reel-in.
+After you [join a server](https://github.com/Tnze/gomcbot/wiki/Join-a-server), use `g.UseItem(true)` to swing your rod (which hold in hand beforehand). Then listening the sound of fish hooked and call `g.UseItem(true)` again to reel-in.  
+The complete code can be found [here](https://gist.github.com/Tnze/c414ef6ec775eaa9ccc82ea8e952884e).
 ```go
 for e := range events { //Reciving events
 	switch e {
