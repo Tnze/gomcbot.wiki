@@ -18,7 +18,7 @@ for e := range events {
 # Chat Event
 Chat message is not sending by previous. However, if you want to handle chat messages, you should set a callback function:
 ```go
-game.SetChatCallBack(func(msg string, pos byte) {
+game.SetChatCallBack(func(msg gomcbot.ChatMsg, pos byte) {
 	if pos == 0 {
 		fmt.Println(msg)
 	}
