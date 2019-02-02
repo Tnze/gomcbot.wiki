@@ -29,7 +29,7 @@ The pos can be 0, 1 or 2. It tells where client should display this message:
  - 1: system message (chat box)
  - 2: game info (above hotbar) 
  
-The `msg` is a JSON string which format you can found [here](https://wiki.vg/Chat)
+Call `msg.String()` to get and save the string of msg with ANSI escape code. On Linux/MacOS X, just print it and it'll show the color and font. On Windows, you may be need `github.com/mattn/go-colorable` to support it.
 
 # Sound Event
 Like Chat, the sound played event is also a callback. To set a sound callback function, use 
