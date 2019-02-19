@@ -18,5 +18,5 @@ After you [join a server](https://github.com/Tnze/gomcbot/wiki/Join-a-server), u
 	}
 ```
 After preparing fishing (look at water and hold a fishing rod), quit game and run the code. You could join with another account to check if robot is work.
-> In multi-game, this robot may be effect by other angler (if they are near enough that robot can "hear" the sound their fish bits)
+> In multi-game, this robot may be effected by other angler (if they are near enough that robot can "hear" the sound their fish bits)
 ![fishing machine is not needed](./2019-01-22_23.09.23.png)
