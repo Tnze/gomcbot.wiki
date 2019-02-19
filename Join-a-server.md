@@ -3,7 +3,7 @@
 package main
 
 import (
-	mb "github.com/Tnze/gomcbot"
+	bot "github.com/Tnze/gomcbot"
 	auth "github.com/Tnze/gomcbot/authenticate"
 )
 
@@ -26,9 +26,9 @@ func main() {
 	go game.HandleGame()
 
 	for e := range events {//Reciving events
-		switch e {
-		case mb.PlayerSpawnEvent:
-			fmt.Println("Player is spawn!")
+		switch e.(type) {
+		case bot.PlayerSpawnEvent:
+			fmt.Println("Player is spawned!")
 		}
 	}
 }
@@ -40,7 +40,7 @@ Previous code can join both online and offline mode server, but to joining a off
 package main
 
 import (
-	mb "github.com/Tnze/gomcbot"
+	bot "github.com/Tnze/gomcbot"
 )
 
 func main() {
@@ -57,9 +57,9 @@ func main() {
 
 	go game.HandleGame()
 	for e := range events {
-		switch e {
-		case mb.PlayerSpawnEvent:
-			fmt.Println("Player is spawn!")
+		switch e.(type) {
+		case bot.PlayerSpawnEvent:
+			fmt.Println("Player is spawned!")
 		}
 	}
 }
