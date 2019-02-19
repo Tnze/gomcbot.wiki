@@ -5,7 +5,6 @@ Here is a example to send a serious of "emmm".
 package main
 
 import (
-	"fmt"
 	bot "github.com/Tnze/gomcbot"
 	"time"
 )
@@ -22,7 +21,7 @@ func main() {
 	go g.HandleGame()
 
 	for e := range events {
-		switch e {
+		switch e.(type) {
 		case bot.PlayerSpawnEvent:
 			// only send chat messages after you spawn! emmmmmm
 			go sendemmm(g)
@@ -42,5 +41,4 @@ func sendemmm(g *bot.Game) {
 		time.Sleep(time.Second)
 	}
 }
-
 ```
